@@ -1,3 +1,17 @@
+# 🎄 کریسمس صلیبی: هر روز یک در تازه
+[meta]: <> (
+timestamp: 2026-12-01
+category: store
+)
+
+تقویم کریسمس بازگشته است، این بار روی UCP3! تا کریسمس هر روز یک در تازه باز می‌شود: یک نقشهٔ زمستانی دست‌ساز، در سطح Story، Normal یا Hard، و هر لرد هوش مصنوعی برای هر سطح جداگانه تنظیم شده است. در 1 هم‌اکنون باز است.
+
+در زبانهٔ **فروشگاه**، **A Crusader's Christmas: Normal** را نصب کنید (برای Story و Hard آن را با ▸ باز کنید).
+
+فروشگاه 3.0.8 ماژول‌های تازهٔ بسیاری هم دارد. سپاس فراوان از Monsterfish برای بافت‌های برفی و بسیاری از این ماژول‌ها: Smooth Zoom, Smarter Walls, Smarter Buildings, Smarter Pathing, Smarter Recruits, Improved Siegeengines, Improved Tunnelers, Outpost Control, Gatehouse Fixes, Attack Move, Themed Buildings, Autosave, Build Over Workers, Map Editor Improvements.
+
+---
+
 # نسخهٔ 3.0.8 فریم‌ورک مادینگ منتشر شد
 [meta]: <> (
 timestamp: 2026-12-01

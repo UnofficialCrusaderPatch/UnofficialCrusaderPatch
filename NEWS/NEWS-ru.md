@@ -1,3 +1,17 @@
+# 🎄 Рождество крестоносца: каждый день новая дверь
+[meta]: <> (
+timestamp: 2026-12-01
+category: store
+)
+
+Адвент-календарь вернулся, теперь на UCP3! Каждый день до Рождества открывается новая дверь: созданная вручную зимняя карта, на сложности Story, Normal или Hard, где каждый ИИ-лорд настроен под каждую сложность. Дверь 1 уже открыта.
+
+На вкладке **Магазин** установите **A Crusader's Christmas: Normal** (раскройте его через ▸, чтобы выбрать Story или Hard).
+
+Магазин 3.0.8 также приносит много новых модулей. Огромное спасибо Monsterfish за снежные текстуры и многие из них: Smooth Zoom, Smarter Walls, Smarter Buildings, Smarter Pathing, Smarter Recruits, Improved Siegeengines, Improved Tunnelers, Outpost Control, Gatehouse Fixes, Attack Move, Themed Buildings, Autosave, Build Over Workers, Map Editor Improvements.
+
+---
+
 # Вышла версия 3.0.8 Modding Framework
 [meta]: <> (
 timestamp: 2026-12-01

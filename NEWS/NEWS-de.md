@@ -1,3 +1,17 @@
+# 🎄 Weihnachtskreuzzug: jeden Tag ein neues Türchen
+[meta]: <> (
+timestamp: 2026-12-01
+category: store
+)
+
+Der Adventskalender ist zurück, jetzt für UCP3! Bis Weihnachten öffnet sich jeden Tag ein neues Türchen: eine handgemachte Winterkarte, in Story, Normal oder Hard, mit jedem KI-Lord für jede Schwierigkeit abgestimmt. Türchen 1 ist schon offen.
+
+Installiert im Tab **Store** **A Crusader's Christmas: Normal** (mit ▸ aufklappen für Story und Hard).
+
+Der 3.0.8-Store bringt außerdem viele neue Module. Ein riesiges Dankeschön an Monsterfish für die Schneetexturen und viele davon: Smooth Zoom, Smarter Walls, Smarter Buildings, Smarter Pathing, Smarter Recruits, Improved Siegeengines, Improved Tunnelers, Outpost Control, Gatehouse Fixes, Attack Move, Themed Buildings, Autosave, Build Over Workers, Map Editor Improvements.
+
+---
+
 # Modding Framework Version 3.0.8 veröffentlicht
 [meta]: <> (
 timestamp: 2026-12-01
