@@ -1,3 +1,39 @@
+# Modding Framework Version 3.0.8 veröffentlicht
+[meta]: <> (
+timestamp: 2026-12-01
+category: framework
+)
+
+UCP 3.0.8 ist da! Der Launcher bietet euch das Update an; dafür braucht ihr GUI 1.0.17 oder neuer.
+
+- Schnellerer Spielstart: AOB-Scans durchsuchen nur noch das Spiel und werden zwischengespeichert.
+- Eine fehlerhafte Erweiterung hält nicht mehr alle anderen auf: Die Fehlermeldung nennt sie, und nur die Erweiterungen, die von ihr abhängen, werden übersprungen.
+- Mit **Mehrere Spiele erlauben** im Launcher startet ihr mehr als ein Spiel gleichzeitig. Jedes Spiel schreibt sein eigenes Log.
+- Der Digest des aktiven Setups steht im Hauptmenü.
+- Die russische Spielsprache wird erkannt.
+- Neue Funktionen und Fehlerbehebungen für Erweiterungsautoren findet ihr in den [Release Notes](https://github.com/UnofficialCrusaderPatch/UnofficialCrusaderPatch3/releases/tag/v3.0.8).
+
+---
+
+# GUI Version 1.0.17 veröffentlicht
+[meta]: <> (
+timestamp: 2026-12-01
+category: frontend
+)
+
+Launcher 1.0.17 ist da. [Hier herunterladen](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/releases/latest).
+
+- **Store:** Sucht Erweiterungen nach Name, Beschreibung und Tags, filtert nach Tags, wählt eine Konfiguration aus einer Erweiterungsfamilie und deinstalliert Erweiterungen auch, während sie aktiv sind. Die Details zeigen Abhängigkeitsbäume.
+- Beschreibungen können Seiten, Bilder und farbigen Text enthalten.
+- Verlangt eine Erweiterung für eine eurer Einstellungen einen anderen Wert, übernimmt der Launcher ihn und zeigt jede Änderung als alt → neu.
+- Bevor ihr ein Modul entfernt, von dem eure Spielstände abhängen, fragt der Launcher nach.
+- Der Tab **Inhalt** öffnet den ucp-Ordner oder jede installierte Erweiterung.
+- Neue Installationen starten mit UCP3 Basics + Fixes aus dem Store.
+
+[Vollständiges Changelog](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/wiki/Changelog#v1017)
+
+---
+
 # UCP-Recorder ist jetzt im Shop!
 [meta]: <> (
 timestamp: 2026-09-11

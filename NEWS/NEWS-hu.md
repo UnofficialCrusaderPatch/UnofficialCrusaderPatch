@@ -1,3 +1,39 @@
+# Megjelent a Modding Framework 3.0.8-as verziója
+[meta]: <> (
+timestamp: 2026-12-01
+category: framework
+)
+
+Megjelent az UCP 3.0.8! A launcher felajánlja a frissítést; ehhez GUI 1.0.17 vagy újabb kell.
+
+- Gyorsabb játékindítás: az AOB-keresések csak a játékot vizsgálják, és gyorsítótárba kerülnek.
+- Egy hibás bővítmény már nem állítja le az összes többit: a hibaüzenet megnevezi, és csak a tőle függő bővítmények maradnak ki.
+- A launcher **Több játék engedélyezése** beállításával egyszerre több játékot is futtathatsz. Minden játék saját naplót ír.
+- Az aktív beállítások kivonata (digest) megjelenik a főmenüben.
+- A játék orosz nyelvét is felismeri.
+- A bővítménykészítőknek szóló új funkciókat és javításokat a [kiadási megjegyzések](https://github.com/UnofficialCrusaderPatch/UnofficialCrusaderPatch3/releases/tag/v3.0.8) sorolják fel.
+
+---
+
+# Megjelent a GUI 1.0.17-es verziója
+[meta]: <> (
+timestamp: 2026-12-01
+category: frontend
+)
+
+Megjelent a launcher 1.0.17-es verziója. [Töltsd le innen](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/releases/latest).
+
+- **Áruház:** keress bővítményeket név, leírás és címkék alapján, szűrj címkékre, válassz egy konfigurációt egy bővítménycsaládból, és távolíts el bővítményeket akkor is, ha aktívak. A részletek függőségi fákat mutatnak.
+- A leírások oldalakat, képeket és színes szöveget is tartalmazhatnak.
+- Ha egy bővítmény más értéket kér valamelyik beállításodhoz, a launcher alkalmazza, és minden változást régi → új formában mutat.
+- Mielőtt eltávolítasz egy modult, amelytől a mentéseid függenek, a launcher rákérdez.
+- A **Tartalom** lap megnyitja az ucp mappát vagy bármelyik telepített bővítményt.
+- Az új telepítések az Áruházból származó UCP3 Basics + Fixes csomaggal indulnak.
+
+[Teljes változásnapló](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/wiki/Changelog#v1017)
+
+---
+
 # Az UCP-Recorder már elérhető az Áruházban!
 [meta]: <> (
 timestamp: 2026-09-11

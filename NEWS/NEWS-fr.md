@@ -1,3 +1,39 @@
+# Modding Framework version 3.0.8 publiée
+[meta]: <> (
+timestamp: 2026-12-01
+category: framework
+)
+
+UCP 3.0.8 est disponible ! Le lanceur vous propose la mise à jour ; il faut la GUI 1.0.17 ou plus récente.
+
+- Démarrage plus rapide : les scans AOB ne parcourent plus que le jeu et sont mis en cache.
+- Une extension défaillante n’arrête plus toutes les autres : l’erreur la nomme, et seules les extensions qui en dépendent sont ignorées.
+- Lancez plusieurs parties à la fois avec **Autoriser plusieurs jeux** dans le lanceur. Chaque jeu écrit son propre journal.
+- L’empreinte (digest) de la configuration active s’affiche dans le menu principal.
+- La langue russe du jeu est détectée.
+- Les nouvelles fonctions et corrections pour les auteurs d’extensions sont dans les [notes de version](https://github.com/UnofficialCrusaderPatch/UnofficialCrusaderPatch3/releases/tag/v3.0.8).
+
+---
+
+# GUI version 1.0.17 publiée
+[meta]: <> (
+timestamp: 2026-12-01
+category: frontend
+)
+
+Le lanceur 1.0.17 est disponible. [Téléchargez-le ici](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/releases/latest).
+
+- **Magasin :** cherchez des extensions par nom, description et tags, filtrez par tags, choisissez une configuration dans une famille d’extensions et désinstallez des extensions même lorsqu’elles sont actives. Les détails affichent les arbres de dépendances.
+- Les descriptions peuvent contenir des pages, des images et du texte en couleur.
+- Lorsqu’une extension exige une autre valeur pour l’un de vos réglages, le lanceur l’applique et affiche chaque changement sous la forme ancien → nouveau.
+- Avant que vous ne retiriez un module dont dépendent vos sauvegardes, le lanceur vous demande confirmation.
+- L’onglet **Contenu** ouvre le dossier ucp ou n’importe quelle extension installée.
+- Les nouvelles installations commencent avec UCP3 Basics + Fixes depuis le Magasin.
+
+[Journal des modifications complet](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/wiki/Changelog#v1017)
+
+---
+
 # UCP-Recorder est maintenant dans la boutique !
 [meta]: <> (
 timestamp: 2026-09-11

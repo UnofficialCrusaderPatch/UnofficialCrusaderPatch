@@ -1,3 +1,39 @@
+# Modding Framework 3.0.8 sürümü yayınlandı
+[meta]: <> (
+timestamp: 2026-12-01
+category: framework
+)
+
+UCP 3.0.8 çıktı! Başlatıcı güncellemeyi size sunar; GUI 1.0.17 veya üstü gerekir.
+
+- Daha hızlı oyun başlangıcı: AOB taramaları yalnızca oyunu tarar ve önbelleğe alınır.
+- Hatalı bir eklenti artık diğer tüm eklentileri durdurmuyor: hata mesajı eklentinin adını verir ve yalnızca ona bağlı eklentiler atlanır.
+- Başlatıcıdaki **Birden Fazla Oyuna İzin Ver** ile aynı anda birden fazla oyun çalıştırın. Her oyun kendi günlüğünü yazar.
+- Etkin kurulumun özeti (digest) ana menüde görünür.
+- Oyunun Rusça dili algılanır.
+- Eklenti geliştiricileri için yeni işlevler ve düzeltmeler [sürüm notlarında](https://github.com/UnofficialCrusaderPatch/UnofficialCrusaderPatch3/releases/tag/v3.0.8) listelenir.
+
+---
+
+# GUI 1.0.17 sürümü yayınlandı
+[meta]: <> (
+timestamp: 2026-12-01
+category: frontend
+)
+
+Başlatıcı 1.0.17 çıktı. [Buradan indirin](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/releases/latest).
+
+- **Mağaza:** eklentileri ad, açıklama ve etiketlere göre arayın, etiketlere göre filtreleyin, bir eklenti ailesinden tek bir yapılandırma seçin ve eklentileri etkinken bile kaldırın. Ayrıntılarda bağımlılık ağaçları görünür.
+- Açıklamalar sayfalar, resimler ve renkli metin içerebilir.
+- Bir eklenti ayarlarınızdan biri için farklı bir değer gerektirdiğinde başlatıcı bunu uygular ve her değişikliği eski → yeni olarak gösterir.
+- Kayıtlı oyunlarınızın bağlı olduğu bir modülü kaldırmadan önce başlatıcı onay ister.
+- **İçerik** sekmesi ucp klasörünü veya yüklü herhangi bir eklentiyi açar.
+- Yeni kurulumlar Mağaza'dan UCP3 Basics + Fixes ile başlar.
+
+[Tüm değişiklik günlüğü](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/wiki/Changelog#v1017)
+
+---
+
 # UCP-Recorder artık Mağazada!
 [meta]: <> (
 timestamp: 2026-09-11
