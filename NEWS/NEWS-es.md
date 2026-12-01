@@ -1,3 +1,39 @@
+# Modding Framework versión 3.0.8 publicada
+[meta]: <> (
+timestamp: 2026-12-01
+category: framework
+)
+
+¡UCP 3.0.8 ya está aquí! El lanzador te ofrece la actualización; necesitas la GUI 1.0.17 o posterior.
+
+- Inicio más rápido: los escaneos AOB solo recorren el juego y se guardan en caché.
+- Una extensión defectuosa ya no detiene todas las demás: el error la nombra y solo se omiten las extensiones que dependen de ella.
+- Ejecuta varias partidas a la vez con **Permitir múltiples juegos** en el lanzador. Cada juego escribe su propio registro.
+- El resumen (digest) de la configuración activa aparece en el menú principal.
+- Se detecta el idioma ruso del juego.
+- Las nuevas funciones y correcciones para autores de extensiones están en las [notas de la versión](https://github.com/UnofficialCrusaderPatch/UnofficialCrusaderPatch3/releases/tag/v3.0.8).
+
+---
+
+# GUI versión 1.0.17 publicada
+[meta]: <> (
+timestamp: 2026-12-01
+category: frontend
+)
+
+El lanzador 1.0.17 ya está disponible. [Descárgalo aquí](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/releases/latest).
+
+- **Tienda:** busca extensiones por nombre, descripción y etiquetas, filtra por etiquetas, elige una configuración de una familia de extensiones y desinstala extensiones incluso mientras están activas. Los detalles muestran árboles de dependencias.
+- Las descripciones pueden mostrar páginas, imágenes y texto en color.
+- Cuando una extensión requiere otro valor para uno de tus ajustes, el lanzador lo aplica y muestra cada cambio como anterior → nuevo.
+- Antes de quitar un módulo del que dependen tus partidas guardadas, el lanzador te pregunta.
+- La pestaña **Contenido** abre la carpeta ucp o cualquier extensión instalada.
+- Las instalaciones nuevas empiezan con UCP3 Basics + Fixes de la Tienda.
+
+[Registro de cambios completo](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/wiki/Changelog#v1017)
+
+---
+
 # ¡UCP-Recorder ya está en la tienda!
 [meta]: <> (
 timestamp: 2026-09-11

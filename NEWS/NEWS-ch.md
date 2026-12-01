@@ -1,3 +1,39 @@
+# Modding Framework 3.0.8 版本发布
+[meta]: <> (
+timestamp: 2026-12-01
+category: framework
+)
+
+UCP 3.0.8 现已发布！启动器会提供更新，需要 GUI 1.0.17 或更高版本。
+
+- 游戏启动更快：AOB 扫描只搜索游戏本身，并缓存结果。
+- 出错的扩展不再阻止其他所有扩展：错误信息会指明该扩展，只有依赖它的扩展会被跳过。
+- 在启动器中开启 **允许运行多个游戏**，即可同时运行多个游戏。每个游戏写入各自的日志。
+- 主菜单显示当前配置的摘要（digest）。
+- 现在可以识别俄语游戏语言。
+- 面向扩展作者的新函数和修复请见[发布说明](https://github.com/UnofficialCrusaderPatch/UnofficialCrusaderPatch3/releases/tag/v3.0.8)。
+
+---
+
+# GUI 1.0.17 版本发布
+[meta]: <> (
+timestamp: 2026-12-01
+category: frontend
+)
+
+启动器 1.0.17 现已发布。[点此下载](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/releases/latest)。
+
+- **商店：** 按名称、描述和标签搜索扩展，按标签筛选，从扩展系列中选择一种配置，并且即使扩展处于启用状态也能卸载。详情页显示依赖树。
+- 描述可以包含分页、图片和彩色文字。
+- 当某个扩展要求你的某项设置使用其他值时，启动器会自动应用，并以“旧值 → 新值”的形式显示每项更改。
+- 在你移除存档所依赖的模块之前，启动器会先询问。
+- **内容** 选项卡可以打开 ucp 文件夹或任何已安装的扩展。
+- 新安装默认使用商店中的 UCP3 Basics + Fixes。
+
+[完整更新日志](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/wiki/Changelog#v1017)
+
+---
+
 # UCP-Recorder 现已上架商店！
 [meta]: <> (
 timestamp: 2026-09-11

@@ -1,3 +1,39 @@
+# Modding Framework version 3.0.8 released
+[meta]: <> (
+timestamp: 2026-12-01
+category: framework
+)
+
+UCP 3.0.8 is out! The launcher offers the update; it needs GUI 1.0.17 or later.
+
+- Faster game start: AOB scans search only the game and are cached.
+- A broken extension no longer stops all the others: the error names it, and only the extensions that depend on it are skipped.
+- Run more than one game at once with **Allow Multiple Games** in the launcher. Each game writes its own log.
+- The active setup digest shows on the main menu.
+- The Russian game language is detected.
+- New functions and fixes for extension authors are listed in the [release notes](https://github.com/UnofficialCrusaderPatch/UnofficialCrusaderPatch3/releases/tag/v3.0.8).
+
+---
+
+# GUI version 1.0.17 released
+[meta]: <> (
+timestamp: 2026-12-01
+category: frontend
+)
+
+Launcher 1.0.17 is out. [Download it here](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/releases/latest).
+
+- **Store:** search extensions by name, description and tags, filter by tags, choose one configuration from an extension family, and uninstall extensions even while they are active. Details show dependency trees.
+- Descriptions can show pages, pictures and coloured text.
+- When an extension requires a different value for one of your settings, the launcher applies it and shows each change as old → new.
+- Before you remove a module your saved games depend on, the launcher asks first.
+- The **Content** tab opens the ucp folder or any installed extension.
+- New installations start with UCP3 Basics + Fixes from the Store.
+
+[Full changelog](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/wiki/Changelog#v1017)
+
+---
+
 # UCP-Recorder is now in the Shop!
 [meta]: <> (
 timestamp: 2026-09-11
