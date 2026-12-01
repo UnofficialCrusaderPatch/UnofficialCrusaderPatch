@@ -1,3 +1,17 @@
+# 🎄 Bir Haçlının Noeli: her gün yeni bir kapı
+[meta]: <> (
+timestamp: 2026-12-01
+category: store
+)
+
+Yılbaşı takvimi geri döndü, artık UCP3'te! Noel'e kadar her gün yeni bir kapı açılıyor: el yapımı bir kış haritası; Story, Normal veya Hard zorlukta ve her yapay zekâ lordu her zorluk için ayarlanmış. 1. kapı şimdi açık.
+
+**Mağaza** sekmesinde **A Crusader's Christmas: Normal** paketini kurun (Story ve Hard için ▸ ile genişletin).
+
+3.0.8 Mağazası birçok yeni modül de getiriyor. Kar dokuları ve birçok modül için Monsterfish'e çok teşekkürler: Smooth Zoom, Smarter Walls, Smarter Buildings, Smarter Pathing, Smarter Recruits, Improved Siegeengines, Improved Tunnelers, Outpost Control, Gatehouse Fixes, Attack Move, Themed Buildings, Autosave, Build Over Workers, Map Editor Improvements.
+
+---
+
 # Modding Framework 3.0.8 sürümü yayınlandı
 [meta]: <> (
 timestamp: 2026-12-01

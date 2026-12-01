@@ -1,3 +1,17 @@
+# 🎄 十字军的圣诞节：每天开启一扇新门
+[meta]: <> (
+timestamp: 2026-12-01
+category: store
+)
+
+圣诞日历回来了，现已登陆 UCP3！圣诞节前每天开启一扇新门：每扇门都是一张手工制作的冬季地图，可选 Story、Normal 或 Hard 难度，每位 AI 领主都针对每个难度单独调校。第 1 扇门现已开启。
+
+在 **商店** 选项卡中安装 **A Crusader's Christmas: Normal**（点击 ▸ 展开即可选择 Story 和 Hard）。
+
+3.0.8 商店还带来了许多新模块。衷心感谢 Monsterfish 制作的雪景纹理和其中许多模块：Smooth Zoom, Smarter Walls, Smarter Buildings, Smarter Pathing, Smarter Recruits, Improved Siegeengines, Improved Tunnelers, Outpost Control, Gatehouse Fixes, Attack Move, Themed Buildings, Autosave, Build Over Workers, Map Editor Improvements。
+
+---
+
 # Modding Framework 3.0.8 版本发布
 [meta]: <> (
 timestamp: 2026-12-01

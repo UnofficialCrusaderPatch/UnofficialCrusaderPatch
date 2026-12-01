@@ -1,3 +1,17 @@
+# 🎄 Le Noël du croisé : une nouvelle porte chaque jour
+[meta]: <> (
+timestamp: 2026-12-01
+category: store
+)
+
+Le calendrier de l’Avent est de retour, désormais sur UCP3 ! Chaque jour jusqu’à Noël, une nouvelle porte s’ouvre : une carte d’hiver faite à la main, en Story, Normal ou Hard, avec chaque seigneur IA réglé pour chaque difficulté. La porte 1 est déjà ouverte.
+
+Dans l’onglet **Magasin**, installez **A Crusader's Christmas: Normal** (dépliez-le avec ▸ pour Story et Hard).
+
+Le Magasin 3.0.8 apporte aussi de nombreux nouveaux modules. Un immense merci à Monsterfish pour les textures de neige et beaucoup d’entre eux : Smooth Zoom, Smarter Walls, Smarter Buildings, Smarter Pathing, Smarter Recruits, Improved Siegeengines, Improved Tunnelers, Outpost Control, Gatehouse Fixes, Attack Move, Themed Buildings, Autosave, Build Over Workers, Map Editor Improvements.
+
+---
+
 # Modding Framework version 3.0.8 publiée
 [meta]: <> (
 timestamp: 2026-12-01

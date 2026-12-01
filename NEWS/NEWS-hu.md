@@ -1,3 +1,17 @@
+# 🎄 A keresztes karácsonya: minden nap egy új ajtó
+[meta]: <> (
+timestamp: 2026-12-01
+category: store
+)
+
+Visszatért az adventi naptár, most már UCP3-on! Karácsonyig minden nap kinyílik egy új ajtó: egy kézzel készített téli térkép, Story, Normal vagy Hard nehézségen, minden MI-úrral nehézségenként hangolva. Az 1. ajtó már nyitva van.
+
+Az **Áruház** lapon telepítsd: **A Crusader's Christmas: Normal** (a ▸ jellel nyisd le a Story és a Hard változathoz).
+
+A 3.0.8-as Áruház sok új modult is hoz. Hatalmas köszönet Monsterfishnek a hótextúrákért és sok modulért: Smooth Zoom, Smarter Walls, Smarter Buildings, Smarter Pathing, Smarter Recruits, Improved Siegeengines, Improved Tunnelers, Outpost Control, Gatehouse Fixes, Attack Move, Themed Buildings, Autosave, Build Over Workers, Map Editor Improvements.
+
+---
+
 # Megjelent a Modding Framework 3.0.8-as verziója
 [meta]: <> (
 timestamp: 2026-12-01

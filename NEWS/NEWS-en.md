@@ -1,3 +1,17 @@
+# 🎄 A Crusader's Christmas: a new door every day
+[meta]: <> (
+timestamp: 2026-12-01
+category: store
+)
+
+The Christmas Calendar is back, now on UCP3! Every day until Christmas a new door opens: a hand-made winter map, on Story, Normal or Hard, with every AI lord tuned for each difficulty. Door 1 is open now.
+
+In the **Store** tab, install **A Crusader's Christmas: Normal** (expand it with ▸ for Story and Hard).
+
+The 3.0.8 Store also brings many new modules. Huge thanks to Monsterfish for the snow textures and many of them: Smooth Zoom, Smarter Walls, Smarter Buildings, Smarter Pathing, Smarter Recruits, Improved Siegeengines, Improved Tunnelers, Outpost Control, Gatehouse Fixes, Attack Move, Themed Buildings, Autosave, Build Over Workers, Map Editor Improvements.
+
+---
+
 # Modding Framework version 3.0.8 released
 [meta]: <> (
 timestamp: 2026-12-01
