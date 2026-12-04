@@ -7,12 +7,14 @@ If that also does not work, you can try [this](https://superuser.com/a/1751710)
 
 1. Make sure you have installed [this version of Microsoft's Visual C++ for x86](https://aka.ms/vs/17/release/vc_redist.x86.exe).
 
-2. Still having problems? Try running the game from the command line. Use this command:
+2. Is `luajit` or `ui` among the active extensions? Consider disabling Just-in-Time compilation for `luajit` in the Customisations tab.
+
+3. Still having problems? Try running the game from the command line. Use this command:
     ```cmd
     "Stronghold Crusader.exe" --ucp-console --ucp-verbosity 10 --ucp-console-verbosity 10
     ```
 
-3. If this does not show any warnings or errors, please contact us on GitHub or join [our Discord server](https://discord.gg/P9dkF38Q2t)!
+4. If this does not show any warnings or errors, please contact us on GitHub or join [our Discord server](https://discord.gg/P9dkF38Q2t)!
 
 ---
 
